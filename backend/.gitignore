@@ -1,0 +1,13 @@
+node_modules/
+npm-debug.*
+yarn-error.*
+
+# Security and Private Keys
+.env
+serviceAccountKey.json
+*.pem
+*.key
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
